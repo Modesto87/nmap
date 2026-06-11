@@ -1,8 +1,7 @@
 Nmap [![Build Status](https://github.com/nmap/nmap/actions/workflows/build.yml/badge.svg)](https://github.com/nmap/nmap/actions/workflows/build.yml)
 ====
 
-O Nmap é distribuído sob uma licença personalizada, que é baseada (mas não compatível)
-com a GPLv2. A licença do Nmap permite o uso gratuito por usuários finais, e também oferecemos
+O Nmap é distribuído sob uma licença personalizada, que é baseada na GPLv2 (embora não compatível com ela). A licença do Nmap permite o uso gratuito por usuários finais, e também oferecemos
 uma licença comercial para empresas que desejam redistribuir a tecnologia do Nmap
 com seus produtos. Consulte [Direitos Autorais e Licenciamento do Nmap](https://nmap.org/book/man-legal.html)
 para mais detalhes.
