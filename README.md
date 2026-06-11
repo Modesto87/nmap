@@ -1,43 +1,41 @@
 Nmap [![Build Status](https://github.com/nmap/nmap/actions/workflows/build.yml/badge.svg)](https://github.com/nmap/nmap/actions/workflows/build.yml)
 ====
 
-Nmap is released under a custom license, which is based on (but not compatible
-with) GPLv2. The Nmap license allows free usage by end users, and we also offer
-a commercial license for companies that wish to redistribute Nmap technology
-with their products. See [Nmap Copyright and Licensing](https://nmap.org/book/man-legal.html)
-for full details.
+O Nmap é distribuído sob uma licença personalizada, que é baseada na GPLv2 (embora não compatível com ela). A licença do Nmap permite o uso gratuito por usuários finais, e também oferecemos
+uma licença comercial para empresas que desejam redistribuir a tecnologia do Nmap
+com seus produtos. Consulte [Direitos Autorais e Licenciamento do Nmap](https://nmap.org/book/man-legal.html)
+para mais detalhes.
 
-The latest version of this software as well as binary installers for Windows,
-macOS, and Linux (RPM) are available from
+A versão mais recente deste software, bem como instaladores binários para Windows,
+macOS e Linux (RPM), estão disponíveis em
 [Nmap.org](https://nmap.org/download.html)
 
-Full documentation is also available
-[on the Nmap.org website](https://nmap.org/docs.html).
+A documentação completa também está disponível
+[no site Nmap.org](https://nmap.org/docs.html).
 
-Questions and suggestions may be sent to
-[the Nmap-dev mailing list](https://nmap.org/mailman/listinfo/dev).
+Dúvidas e sugestões podem ser enviadas para
+[a lista de discussão Nmap-dev](https://nmap.org/mailman/listinfo/dev).
 
-Installing
+Instalação
 ----------
-Ideally, you should be able to just type:
+Idealmente, você deve conseguir simplesmente digitar:
 
     ./configure
     make
     make install
 
-For far more in-depth compilation, installation, and removal notes, read the
-[Nmap Install Guide](https://nmap.org/book/install.html) on Nmap.org.
+Para notas muito mais detalhadas sobre compilação, instalação e remoção, leia o
+[Guia de Instalação do Nmap](https://nmap.org/book/install.html) em Nmap.org.
 
-Using Nmap
+Usando o Nmap
 ----------
-Nmap has a lot of features, but getting started is as easy as running `nmap
-scanme.nmap.org`. Running `nmap` without any parameters will give a helpful
-list of the most common options, which are discussed in depth in [the man
-page](https://nmap.org/book/man.html). Users who prefer a graphical interface
-can use the included [Zenmap front-end](https://nmap.org/zenmap/).
+O Nmap possui muitos recursos, mas começar a usá-lo é tão simples quanto executar `nmap
+scanme.nmap.org`. Executar `nmap` sem nenhum parâmetro exibirá uma lista útil
+das opções mais comuns, que são discutidas em profundidade na [página
+de manual](https://nmap.org/book/man.html). Usuários que preferem uma interface gráfica
+podem usar o [front-end Zenmap](https://nmap.org/zenmap/) incluído.
 
-Contributing
+Contribuindo
 ------------
-Information about filing bug reports and contributing to the Nmap project can
-be found in the [HACKING](HACKING) and [CONTRIBUTING.md](CONTRIBUTING.md)
-files.
+Informações sobre como registrar relatórios de erro e contribuir com o projeto Nmap podem
+ser encontradas nos arquivos [HACKING](HACKING) e [CONTRIBUTING.md](CONTRIBUTING.md).
