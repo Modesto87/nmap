@@ -1,49 +1,49 @@
-# Table of Contents
+# Índice
 ---
 
- * [Introduction](#intro)
- * [Code Repository](#repo)
- * [Bug Reports](#bug)
+ * [Introdução](#intro)
+ * [Repositório de Código](#repo)
+ * [Relatórios de Erro](#bug)
  * [Pull Requests](#pr)
- * [issues.nmap.org redirector](#issues)
- * [The HACKING file](#hacking)
+ * [Redirecionador issues.nmap.org](#issues)
+ * [O arquivo HACKING](#hacking)
 
-## <a name="intro"></a>Introduction
+## <a name="intro"></a>Introdução
 
-This file serves as a supplement to the [HACKING file](HACKING). It contains information specifically about Nmap's use of Github and how contributors can use Github services to participate in Nmap development.
+Este arquivo serve como um complemento ao [arquivo HACKING](HACKING). Ele contém informações especificamente sobre o uso do Github pelo Nmap e como os colaboradores podem usar os serviços do Github para participar do desenvolvimento do Nmap.
 
-## <a name="repo"></a>Code Repository
+## <a name="repo"></a>Repositório de Código
 
-The authoritative code repository is still the Subversion repository at [https://svn.nmap.org/nmap](https://svn.nmap.org/nmap). The Github repository is synchronized once per hour. All commits are made directly to Subversion, so Github is a read-only mirror.
+O repositório de código oficial ainda é o repositório Subversion em [https://svn.nmap.org/nmap](https://svn.nmap.org/nmap). O repositório do Github é sincronizado uma vez por hora. Todos os commits são feitos diretamente no Subversion, portanto o Github é um espelho somente leitura.
 
-## <a name="bug"></a>Bug Reports
+## <a name="bug"></a>Relatórios de Erro
 
-Nmap uses Github Issues to keep track of bug reports. Please be sure to include the version of Nmap that you are using, steps to reproduce the bug, and a description of what you expect to be the correct behavior.
+O Nmap usa o Github Issues para acompanhar relatórios de erro. Certifique-se de incluir a versão do Nmap que você está usando, os passos para reproduzir o erro e uma descrição do comportamento correto esperado.
 
 ## <a name="pr"></a>Pull Requests
 
-Nmap welcomes your code contribution in the form of a Github Pull Request. Since the Github repository is currently read-only, we cannot merge directly from the PR. Instead, we will convert your PR into a patch and apply it to the Subversion repository. We will be sure to properly credit you in the CHANGELOG file, and the commit message will reference the PR number.
+O Nmap aceita sua contribuição de código na forma de um Pull Request no Github. Como o repositório do Github é atualmente somente leitura, não podemos fazer o merge diretamente do PR. Em vez disso, converteremos seu PR em um patch e o aplicaremos ao repositório Subversion. Daremos os devidos créditos a você no arquivo CHANGELOG, e a mensagem do commit fará referência ao número do PR.
 
-Because not all Nmap committers use Github daily, it is helpful to send a
-notification email to [dev@nmap.org](mailto:dev@nmap.org) referencing the PR and including a short
-description of the functionality of the patch.
+Como nem todos os committers do Nmap usam o Github diariamente, é útil enviar um
+e-mail de notificação para [dev@nmap.org](mailto:dev@nmap.org) referenciando o PR e incluindo uma breve
+descrição da funcionalidade do patch.
 
-Using pull requests has several advantages over emailed patches:
+O uso de pull requests tem várias vantagens em relação a patches enviados por e-mail:
 
-1. It allows Travis CI build tests to run and check for code issues.
+1. Permite que os testes de build do Travis CI sejam executados e verifiquem problemas no código.
 
-2. Github's interface makes it easy to have a threaded discussion of code
-changes.
+2. A interface do Github facilita a realização de discussões encadeadas sobre as
+alterações no código.
 
-3. Referencing contributions by PR number is more convenient than tracking by
-[seclists.org](http://seclists.org/) mail archive URL, especially when the discussion spans more than
-one quarter year.
+3. Referenciar contribuições pelo número do PR é mais conveniente do que rastrear pela
+URL do arquivo de e-mails do [seclists.org](http://seclists.org/), especialmente quando a discussão se estende por mais de
+um trimestre.
 
-## <a name="issues"></a>issues.nmap.org redirector
+## <a name="issues"></a>Redirecionador issues.nmap.org
 
-For convenience, you may use [issues.nmap.org](http://issues.nmap.org) to redirect to issues (bug reports and pull requests) by number (e.g. [http://issues.nmap.org/34](http://issues.nmap.org/34)) or to link to the new-issue page: [http://issues.nmap.org/new](http://issues.nmap.org/new).
+Por conveniência, você pode usar [issues.nmap.org](http://issues.nmap.org) para redirecionar para issues (relatórios de erro e pull requests) pelo número (por exemplo, [http://issues.nmap.org/34](http://issues.nmap.org/34)) ou para acessar a página de nova issue: [http://issues.nmap.org/new](http://issues.nmap.org/new).
 
-## <a name="hacking"></a>The HACKING file
+## <a name="hacking"></a>O arquivo HACKING
 
-General information about hacking Nmap and engaging with our community of
-developers and users can be found in the [HACKING file](HACKING). It describes how to get started, licensing, style guidance, and how to use the dev mailing list.
+Informações gerais sobre como contribuir com o código do Nmap e interagir com nossa comunidade de
+desenvolvedores e usuários podem ser encontradas no [arquivo HACKING](HACKING). Ele descreve como começar, licenciamento, orientações de estilo e como usar a lista de discussão de desenvolvimento.
