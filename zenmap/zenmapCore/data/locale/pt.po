@@ -1,15 +1,14 @@
-# Translation of Zenmap to Português Europeu
+# Translation of Zenmap to Português (Portugal)
 # Copyright (C) 2008 - 2021 Nmap Software LLC
 # This file is distributed under the same license as Nmap.
-# Adriano Monteiro Marques <py.adriano@gmail.com>, 2006.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: Zenmap\n"
 "Report-Msgid-Bugs-To: dev@nmap.org\n"
 "POT-Creation-Date: 2025-05-19 16:32+0000\n"
-"PO-Revision-Date: 2006-04-12 11:53-0300\n"
-"Last-Translator: Adriano Monteiro Marques <py.adriano@gmail.com>\n"
+"PO-Revision-Date: 2025-05-19 16:32+0000\n"
+"Last-Translator: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -30,7 +29,7 @@ msgstr "%(profile_name)s em %(targets)s"
 #: zenmapCore/UmitOptionParser.py:77
 #, python-format
 msgid "Use DIR as the user configuration directory. Default: %default"
-msgstr "Usa DIR como o diretório de configuração do usuário. Padrão: %default"
+msgstr "Usa DIR como o directório de configuração do utilizador. Predefinição: %default"
 
 #: zenmapCore/UmitOptionParser.py:91
 msgid ""
@@ -38,7 +37,7 @@ msgid ""
 "once to specify several scan result files."
 msgstr ""
 "Especifica um ficheiro de resultado de análise no formato XML do Nmap. Pode "
-"ser usado mais de uma vez para especificar vários ficheiros de resultado."
+"ser utilizado mais de uma vez para especificar vários ficheiros de resultado."
 
 #: zenmapCore/UmitOptionParser.py:102
 #, python-format
@@ -50,7 +49,7 @@ msgid ""
 "Begin with the specified profile selected. If combined with the -t (--"
 "target) option, automatically run the profile against the specified target."
 msgstr ""
-"Inicia com o perfil especificado selecionado. Se combinado com a opção -t (--"
+"Inicia com o perfil especificado seleccionado. Se combinado com a opção -t (--"
 "target), executa automaticamente o perfil contra o alvo especificado."
 
 #: zenmapCore/UmitOptionParser.py:121
@@ -58,16 +57,16 @@ msgid ""
 "Specify a target to be used along with other options. If specified alone, "
 "open with the target field filled with the specified target"
 msgstr ""
-"Especifica um alvo para ser usado junto com outras opções. Se especificado "
-"sozinho, abre com o campo de alvo preenchido com o alvo especificado"
+"Especifica um alvo para ser utilizado juntamente com outras opções. Se "
+"especificado sozinho, abre com o campo de alvo preenchido com o alvo especificado"
 
 #: zenmapCore/UmitOptionParser.py:129
 msgid ""
 "Increase verbosity of the output. May be used more than once to get even "
 "more verbosity"
 msgstr ""
-"Aumenta a verbosidade da saída. Pode ser usado mais de uma vez para obter "
-"ainda mais verbosidade"
+"Aumenta a verbosidade da saída. Pode ser utilizado mais de uma vez para "
+"obter ainda mais verbosidade"
 
 #: zenmapCore/UmitConf.py:198
 msgid "No profiles found"
@@ -81,7 +80,7 @@ msgstr "O ficheiro {} está ausente ou corrompido"
 msgid ""
 "There was an error getting the list of scripts from Nmap. Try upgrading Nmap."
 msgstr ""
-"Ocorreu um erro ao obter a lista de scripts do Nmap. Tente atualizar o Nmap."
+"Ocorreu um erro ao obter a lista de scripts do Nmap. Tente actualizar o Nmap."
 
 #: zenmapGUI/ScriptInterface.py:402
 msgid ""
@@ -92,8 +91,8 @@ msgid ""
 msgstr ""
 "Lista de scripts\n"
 "\n"
-"Uma lista de todos os scripts instalados. Ative ou desative um script clicando "
-"na caixa ao lado do nome do script."
+"Uma lista de todos os scripts instalados. Active ou desactive um script "
+"clicando na caixa ao lado do nome do script."
 
 #: zenmapGUI/ScriptInterface.py:406
 msgid ""
@@ -106,7 +105,7 @@ msgstr ""
 "Descrição\n"
 "\n"
 "Esta caixa mostra as categorias às quais um script pertence. Além disso, "
-"fornece uma descrição detalhada do script presente no script. Uma URL aponta "
+"fornece uma descrição detalhada do script presente no script. Um URL aponta "
 "para a documentação NSEDoc online."
 
 #: zenmapGUI/ScriptInterface.py:411
@@ -118,8 +117,8 @@ msgid ""
 msgstr ""
 "Argumentos\n"
 "\n"
-"Uma lista de argumentos que afetam o script selecionado. Insira um valor "
-"clicando no campo de valor ao lado do nome do argumento."
+"Uma lista de argumentos que afectam o script seleccionado. Introduza um "
+"valor clicando no campo de valor ao lado do nome do argumento."
 
 #: zenmapGUI/ScriptInterface.py:418
 msgid "Please wait."
@@ -135,7 +134,7 @@ msgstr "Argumentos"
 
 #: zenmapGUI/ScriptInterface.py:650
 msgid "Select script files"
-msgstr "Selecionar ficheiros de script"
+msgstr "Seleccionar ficheiros de script"
 
 #: zenmapGUI/FilterBar.py:26
 msgid "Host Filter:"
@@ -161,21 +160,21 @@ msgid ""
 "<b>inroute: (ir:)</b> - Matches a router in the scan's traceroute output.\n"
 msgstr ""
 "Digitar texto no campo de pesquisa realiza uma <b>pesquisa por palavra-chave</b> - "
-"a string de pesquisa é comparada com todos os aspectos da máquina.\n"
+"a cadeia de pesquisa é comparada com todos os aspectos da máquina.\n"
 "\n"
-"Para refinar a pesquisa, você pode usar <b>operadores</b> para pesquisar apenas "
+"Para refinar a pesquisa, pode utilizar <b>operadores</b> para pesquisar apenas "
 "campos específicos dentro de uma máquina. A maioria dos operadores tem uma forma "
 "abreviada, listada. \n"
-"<b>target: (t:)</b> - Alvo fornecido pelo usuário, ou um resultado rDNS.\n"
-"<b>os:</b> - Todos os campos relacionados ao SO.\n"
-"<b>open: (op:)</b> - Portas abertas descobertas em uma análise.\n"
-"<b>closed: (cp:)</b> - Portas fechadas descobertas em uma análise.\n"
-"<b>filtered: (fp:)</b> - Portas filtradas descobertas em uma análise.\n"
-"<b>unfiltered: (ufp:)</b> - Portas não filtradas encontradas em uma análise "
-"(usando, por exemplo, uma análise ACK).\n"
+"<b>target: (t:)</b> - Alvo fornecido pelo utilizador, ou um resultado rDNS.\n"
+"<b>os:</b> - Todos os campos relacionados com o SO.\n"
+"<b>open: (op:)</b> - Portas abertas descobertas numa análise.\n"
+"<b>closed: (cp:)</b> - Portas fechadas descobertas numa análise.\n"
+"<b>filtered: (fp:)</b> - Portas filtradas descobertas numa análise.\n"
+"<b>unfiltered: (ufp:)</b> - Portas não filtradas encontradas numa análise "
+"(utilizando, por exemplo, uma análise ACK).\n"
 "<b>open|filtered: (ofp:)</b> - Portas no estado \"aberta|filtrada\".\n"
 "<b>closed|filtered: (cfp:)</b> - Portas no estado \"fechada|filtrada\".\n"
-"<b>service: (s:)</b> - Todos os campos relacionados ao serviço.\n"
+"<b>service: (s:)</b> - Todos os campos relacionados com o serviço.\n"
 "<b>inroute: (ir:)</b> - Corresponde a um router na saída de traceroute da análise.\n"
 
 #: zenmapGUI/ScanHostsView.py:109 radialnet/gui/LegendWindow.py:157
@@ -205,7 +204,7 @@ msgstr "Saída da Análise"
 
 #: zenmapGUI/DiffCompare.py:186
 msgid "Select Scan Result"
-msgstr "Selecione um resultado de análise"
+msgstr "Seleccione um resultado de análise"
 
 #: zenmapGUI/DiffCompare.py:197
 msgid "Error parsing file"
@@ -224,7 +223,7 @@ msgstr ""
 
 #: zenmapGUI/DiffCompare.py:207
 msgid "Cannot open selected file"
-msgstr "Não foi possível abrir o ficheiro selecionado"
+msgstr "Não foi possível abrir o ficheiro seleccionado"
 
 #: zenmapGUI/DiffCompare.py:209
 #, python-format
@@ -266,7 +265,7 @@ msgstr "Erro ao analisar a saída do ndiff"
 #: zenmapGUI/DiffCompare.py:378
 #, python-format
 msgid "The ndiff process terminated with status code %d."
-msgstr "O processo ndiff terminou com o código de status %d."
+msgstr "O processo ndiff terminou com o código de estado %d."
 
 #: zenmapGUI/ScanToolbar.py:80 zenmapGUI/ScanRunDetailsPage.py:79
 msgid "Command:"
@@ -291,7 +290,7 @@ msgstr "Perfil:"
 
 #: zenmapGUI/MainWindow.py:195
 msgid "Sc_an"
-msgstr "Va_rredura"
+msgstr "_Análise"
 
 #: zenmapGUI/MainWindow.py:199
 msgid "_Save Scan"
@@ -299,15 +298,15 @@ msgstr "_Guardar Análise"
 
 #: zenmapGUI/MainWindow.py:201
 msgid "Save current scan results"
-msgstr "Salva resultados da análise atual"
+msgstr "Guarda os resultados da análise actual"
 
 #: zenmapGUI/MainWindow.py:206
 msgid "Save All Scans to _Directory"
-msgstr "Guardar Todas as Análises em _Diretório"
+msgstr "Guardar Todas as Análises em _Directório"
 
 #: zenmapGUI/MainWindow.py:208
 msgid "Save all scans into a directory"
-msgstr "Salva todas as análises em um diretório"
+msgstr "Guarda todas as análises num directório"
 
 #: zenmapGUI/MainWindow.py:213
 msgid "_Open Scan"
@@ -315,7 +314,7 @@ msgstr "_Abrir análise"
 
 #: zenmapGUI/MainWindow.py:215
 msgid "Open the results of a previous scan"
-msgstr "Abre resultados de uma análise previamente salva"
+msgstr "Abre os resultados de uma análise anteriormente guardada"
 
 #: zenmapGUI/MainWindow.py:220
 msgid "_Open Scan in This Window"
@@ -323,7 +322,7 @@ msgstr "_Abrir Análise nesta Janela"
 
 #: zenmapGUI/MainWindow.py:222
 msgid "Append a saved scan to the list of scans in this window."
-msgstr "Adiciona uma análise salva à lista de análises nesta janela."
+msgstr "Adiciona uma análise guardada à lista de análises nesta janela."
 
 #: zenmapGUI/MainWindow.py:226
 msgid "_Tools"
@@ -351,7 +350,7 @@ msgstr "Imprimir..."
 
 #: zenmapGUI/MainWindow.py:246
 msgid "Print the current scan"
-msgstr "Imprime a análise atual"
+msgstr "Imprime a análise actual"
 
 #: zenmapGUI/MainWindow.py:251
 msgid "Quit"
@@ -367,7 +366,7 @@ msgstr "Novo _Perfil ou Comando"
 
 #: zenmapGUI/MainWindow.py:260
 msgid "Create a new scan profile using the current command"
-msgstr "Cria um novo perfil de análise usando o comando atual"
+msgstr "Cria um novo perfil de análise utilizando o comando actual"
 
 #: zenmapGUI/MainWindow.py:265
 msgid "Search Scan Results"
@@ -387,11 +386,11 @@ msgstr "Pesquisa máquinas por critério"
 
 #: zenmapGUI/MainWindow.py:279
 msgid "_Edit Selected Profile"
-msgstr "_Editar Perfil Selecionado"
+msgstr "_Editar Perfil Seleccionado"
 
 #: zenmapGUI/MainWindow.py:281
 msgid "Edit selected scan profile"
-msgstr "Edita o perfil de análise selecionado"
+msgstr "Edita o perfil de análise seleccionado"
 
 #: zenmapGUI/MainWindow.py:285
 msgid "_Profile"
@@ -399,7 +398,7 @@ msgstr "_Perfil"
 
 #: zenmapGUI/MainWindow.py:291
 msgid "Compare Scan Results using Diffies"
-msgstr "Compara resultados de análises usando Diff"
+msgstr "Compara resultados de análises utilizando Diff"
 
 #: zenmapGUI/MainWindow.py:296 zenmapGUI/MainWindow.py:316
 msgid "_Help"
@@ -440,7 +439,7 @@ msgid ""
 "Can't store unsaved scans to the recent scans database:\n"
 "%s"
 msgstr ""
-"Não foi possível armazenar análises não salvas na base de dados de análises "
+"Não foi possível guardar análises não guardadas na base de dados de análises "
 "recentes:\n"
 "%s"
 
@@ -450,7 +449,7 @@ msgstr "Erro ao carregar ficheiro"
 
 #: zenmapGUI/MainWindow.py:579 zenmapGUI/MainWindow.py:658
 msgid "Nothing to save"
-msgstr "Nenhuma modificação a ser salva"
+msgstr "Nenhuma modificação a guardar"
 
 #: zenmapGUI/MainWindow.py:581
 msgid ""
@@ -462,12 +461,12 @@ msgstr ""
 
 #: zenmapGUI/MainWindow.py:589 zenmapGUI/MainWindow.py:667
 msgid "There is a scan still running. Wait until it finishes and then save."
-msgstr "Há uma análise ainda em execução. Aguarde até que ela termine e então salve."
+msgstr "Há uma análise ainda em execução. Aguarde até que termine e depois guarde."
 
 #: zenmapGUI/MainWindow.py:592 zenmapGUI/MainWindow.py:670
 #, python-format
 msgid "There are %u scans still running. Wait until they finish and then save."
-msgstr "Há %u análises ainda em execução. Aguarde até que elas terminem e então salve."
+msgstr "Há %u análises ainda em execução. Aguarde até que terminem e depois guarde."
 
 #: zenmapGUI/MainWindow.py:594 zenmapGUI/MainWindow.py:672
 msgid "Scan is running"
@@ -487,7 +486,7 @@ msgstr ""
 
 #: zenmapGUI/MainWindow.py:681
 msgid "Choose a directory to save scans into"
-msgstr "Escolha um diretório para guardar as análises"
+msgstr "Escolha um directório para guardar as análises"
 
 #: zenmapGUI/MainWindow.py:706 zenmapGUI/MainWindow.py:738
 msgid "Can't save file"
@@ -513,27 +512,27 @@ msgstr "Fechar mesmo assim"
 
 #: zenmapGUI/MainWindow.py:815
 msgid "Unsaved changes"
-msgstr "Alterações não salvas"
+msgstr "Alterações não guardadas"
 
 #: zenmapGUI/MainWindow.py:817
 msgid ""
 "The given scan has unsaved changes.\n"
 "What do you want to do?"
 msgstr ""
-"A análise indicada possui alterações não salvas.\n"
-"O que você deseja fazer?"
+"A análise indicada possui alterações não guardadas.\n"
+"O que deseja fazer?"
 
 #: zenmapGUI/MainWindow.py:856
 msgid "Trying to close"
-msgstr "Tentando fechar"
+msgstr "A tentar fechar"
 
 #: zenmapGUI/MainWindow.py:859
 msgid ""
 "The window you are trying to close has a scan running in the background.\n"
 "What do you want to do?"
 msgstr ""
-"A janela que você está tentando fechar tem uma análise em execução em segundo plano.\n"
-"O que você deseja fazer?"
+"A janela que está a tentar fechar tem uma análise em execução em segundo plano.\n"
+"O que deseja fazer?"
 
 #: zenmapGUI/MainWindow.py:896
 msgid "Can't save Zenmap configuration"
@@ -573,9 +572,9 @@ msgid ""
 "exist. Please check the profile name or type the nmap command you would like "
 "to execute."
 msgstr ""
-"Não há comando para executar. Talvez o perfil selecionado/digitado não "
-"exista. Por favor, verifique o nome do perfil ou digite o comando nmap que "
-"você deseja executar."
+"Não há comando para executar. Talvez o perfil seleccionado/digitado não "
+"exista. Por favor, verifique o nome do perfil ou escreva o comando nmap que "
+"deseja executar."
 
 #: zenmapGUI/ScanInterface.py:468
 msgid "Error building command"
@@ -591,7 +590,7 @@ msgid ""
 "This means that the nmap executable was not found in your system PATH, which "
 "is"
 msgstr ""
-"Isso significa que o executável nmap não foi encontrado no PATH do seu sistema, "
+"Isto significa que o executável nmap não foi encontrado no PATH do seu sistema, "
 "que é"
 
 #: zenmapGUI/ScanInterface.py:491
@@ -600,11 +599,11 @@ msgstr "<indefinido>"
 
 #: zenmapGUI/ScanInterface.py:498
 msgid "plus the extra directory"
-msgstr "mais o diretório extra"
+msgstr "mais o directório extra"
 
 #: zenmapGUI/ScanInterface.py:500
 msgid "plus the extra directories"
-msgstr "mais os diretórios extras"
+msgstr "mais os directórios extras"
 
 #: zenmapGUI/ScanInterface.py:505 zenmapGUI/ScanInterface.py:512
 msgid "Error executing command"
@@ -627,7 +626,7 @@ msgstr ""
 
 #: zenmapGUI/ScanInterface.py:598
 msgid "Cannot merge scan"
-msgstr "Não foi possível mesclar análise"
+msgstr "Não foi possível fundir análise"
 
 #: zenmapGUI/ScanInterface.py:600
 #, python-format
@@ -636,7 +635,7 @@ msgid ""
 "\n"
 "%s"
 msgstr ""
-"Ocorreu um erro ao mesclar o XML da nova análise:\n"
+"Ocorreu um erro ao fundir o XML da nova análise:\n"
 "\n"
 "%s"
 
@@ -667,7 +666,7 @@ msgstr "Análises"
 
 #: zenmapGUI/ScanInterface.py:951
 msgid "No host selected."
-msgstr "Nenhuma máquina selecionada."
+msgstr "Nenhuma máquina seleccionada."
 
 #: zenmapGUI/NmapOutputViewer.py:263
 #, python-format
@@ -677,8 +676,8 @@ msgid ""
 "of Zenmap might not work as expected."
 msgstr ""
 "Aviso: %s \n"
-"O Zenmap continuará executando a análise até o fim. No entanto, alguns "
-"recursos do Zenmap podem não funcionar como esperado."
+"O Zenmap continuará a executar a análise até ao fim. No entanto, algumas "
+"funcionalidades do Zenmap podem não funcionar como esperado."
 
 #: zenmapGUI/NmapOutputViewer.py:267
 #, python-format
@@ -688,8 +687,8 @@ msgid ""
 "expected."
 msgstr ""
 "Aviso: %s \n"
-"A análise foi concluída. No entanto, alguns recursos do Zenmap podem não "
-"funcionar como esperado."
+"A análise foi concluída. No entanto, algumas funcionalidades do Zenmap podem "
+"não funcionar como esperado."
 
 #: zenmapGUI/NmapOutputViewer.py:271
 #, python-format
@@ -699,15 +698,15 @@ msgid ""
 "expected."
 msgstr ""
 "Aviso: %s \n"
-"A análise foi interrompida. Alguns recursos do Zenmap podem não funcionar "
-"como esperado."
+"A análise foi interrompida. Algumas funcionalidades do Zenmap podem não "
+"funcionar como esperado."
 
 #: zenmapGUI/NmapOutputViewer.py:277
 msgid ""
 "You have insufficient resources for Zenmap to be able to display the "
 "complete output from Nmap here. \n"
 msgstr ""
-"Você não tem recursos suficientes para o Zenmap exibir a saída completa "
+"Não tem recursos suficientes para o Zenmap poder exibir a saída completa "
 "do Nmap aqui. \n"
 
 #: zenmapGUI/NmapOutputViewer.py:294
@@ -768,20 +767,20 @@ msgid ""
 msgstr ""
 "<big><b>Como reportar um erro</b></big>\n"
 "\n"
-"Como seu autor, %(nmap)s e %(app)s não são perfeitos. Mas você pode ajudar "
-"a melhorá-los enviando relatórios de erros ou até mesmo escrevendo patches. "
-"Se %(nmap)s não se comportar como esperado, primeiro atualize para a versão "
+"Como o seu autor, %(nmap)s e %(app)s não são perfeitos. Mas pode ajudar a "
+"melhorá-los enviando relatórios de erros ou até escrevendo patches. Se "
+"%(nmap)s não se comportar como esperado, primeiro actualize para a versão "
 "mais recente disponível em <b>%(nmap_web)s</b>. Se o problema persistir, "
-"faça uma pesquisa para determinar se ele já foi descoberto e resolvido. "
-"Tente pesquisar no Google a mensagem de erro ou navegue nos ficheiros "
-"nmap-dev em https://seclists.org. Leia também a página de manual completa. "
-"Se nada resolver, abra um relatório de erro em <b>https://issues.nmap.org</b>. "
-"Por favor, inclua tudo o que você aprendeu sobre o problema, bem como a "
-"versão do Nmap que você está usando e a versão do sistema operativo em "
-"que ele está sendo executado.\n"
+"faça uma pesquisa para determinar se já foi descoberto e resolvido. Tente "
+"pesquisar no Google a mensagem de erro ou navegue nos arquivos nmap-dev em "
+"https://seclists.org. Leia também a página de manual completa. Se nada "
+"resultar, abra um relatório de erro em <b>https://issues.nmap.org</b>. "
+"Por favor, inclua tudo o que aprendeu sobre o problema, bem como a versão "
+"do Nmap que está a utilizar e a versão do sistema operativo em que está a "
+"ser executado.\n"
 "\n"
 "Patches de código para corrigir erros são ainda melhores do que relatórios "
-"de erros. Instruções básicas para criar ficheiros de patch com suas "
+"de erros. Instruções básicas para criar ficheiros de patch com as suas "
 "alterações estão disponíveis em https://nmap.org/data/HACKING\n"
 
 #: zenmapGUI/SearchGUI.py:254
@@ -798,7 +797,7 @@ msgstr "Data"
 
 #: zenmapGUI/SearchGUI.py:412
 msgid "No search method selected!"
-msgstr "Nenhum método de pesquisa selecionado!"
+msgstr "Nenhum método de pesquisa seleccionado!"
 
 #: zenmapGUI/SearchGUI.py:414
 #, python-format
@@ -807,10 +806,10 @@ msgid ""
 "select a method by choosing a directory or by checking the search data base "
 "option in the 'Search options' tab before starting a search"
 msgstr ""
-"%s pode pesquisar resultados em diretórios ou dentro de sua própria base de "
-"dados. Por favor, selecione um método escolhendo um diretório ou marcando a "
-"opção de pesquisar na base de dados na guia 'Opções de pesquisa' antes de "
-"iniciar uma pesquisa"
+"%s pode pesquisar resultados em directórios ou dentro da sua própria base de "
+"dados. Por favor, seleccione um método escolhendo um directório ou marcando a "
+"opção de pesquisar na base de dados no separador 'Opções de pesquisa' antes "
+"de iniciar uma pesquisa"
 
 #: zenmapGUI/SearchGUI.py:884
 msgid ""
@@ -846,35 +845,35 @@ msgid ""
 "<b>inroute: (ir:)</b> - Matches a router in the scan's traceroute output.\n"
 msgstr ""
 "Digitar texto no campo de pesquisa realiza uma <b>pesquisa por palavra-chave</b> - "
-"a string de pesquisa é comparada com toda a saída de cada análise.\n"
+"a cadeia de pesquisa é comparada com toda a saída de cada análise.\n"
 "\n"
-"Para refinar a pesquisa, você pode usar <b>operadores</b> para pesquisar apenas "
+"Para refinar a pesquisa, pode utilizar <b>operadores</b> para pesquisar apenas "
 "dentro de uma parte específica de uma análise. Os operadores podem ser adicionados "
-"à pesquisa de forma interativa clicando no botão <b>Expressões</b>, ou você pode "
-"inseri-los manualmente no campo de pesquisa. A maioria dos operadores tem uma forma "
-"abreviada, listada.\n"
+"à pesquisa de forma interactiva clicando no botão <b>Expressões</b>, ou pode "
+"introduzi-los manualmente no campo de pesquisa. A maioria dos operadores tem uma "
+"forma abreviada, listada.\n"
 "\n"
-"<b>profile: (pr:)</b> - Perfil usado.\n"
-"<b>target: (t:)</b> - Alvo fornecido pelo usuário, ou um resultado rDNS.\n"
+"<b>profile: (pr:)</b> - Perfil utilizado.\n"
+"<b>target: (t:)</b> - Alvo fornecido pelo utilizador, ou um resultado rDNS.\n"
 "<b>option: (o:)</b> - Opções de análise.\n"
 "<b>date: (d:)</b> - A data em que a análise foi realizada. A correspondência "
-"aproximada é possível usando o sufixo \"~\". Cada \"~\" amplia a pesquisa em um "
-"dia em \"cada lado\" da data. Além disso, é possível usar a notação \"date:-n\" "
-"que significa \"n dias atrás\".\n"
+"aproximada é possível utilizando o sufixo \"~\". Cada \"~\" alarga a pesquisa "
+"em um dia em \"cada lado\" da data. Além disso, é possível utilizar a notação "
+"\"date:-n\" que significa \"n dias atrás\".\n"
 "<b>after: (a:)</b> - Corresponde a análises realizadas após a data fornecida "
 "(<i>AAAA-MM-DD</i> ou <i>-n</i>).\n"
 "<b>before (b:)</b> - Corresponde a análises realizadas antes da data fornecida "
 "(<i>AAAA-MM-DD</i> ou <i>-n</i>).\n"
-"<b>os:</b> - Todos os campos relacionados ao SO.\n"
-"<b>scanned: (sp:)</b> - Corresponde a uma porta se ela estava entre as analisadas.\n"
-"<b>open: (op:)</b> - Portas abertas descobertas em uma análise.\n"
-"<b>closed: (cp:)</b> - Portas fechadas descobertas em uma análise.\n"
-"<b>filtered: (fp:)</b> - Portas filtradas descobertas em uma análise.\n"
-"<b>unfiltered: (ufp:)</b> - Portas não filtradas encontradas em uma análise "
-"(usando, por exemplo, uma análise ACK).\n"
+"<b>os:</b> - Todos os campos relacionados com o SO.\n"
+"<b>scanned: (sp:)</b> - Corresponde a uma porta se estava entre as analisadas.\n"
+"<b>open: (op:)</b> - Portas abertas descobertas numa análise.\n"
+"<b>closed: (cp:)</b> - Portas fechadas descobertas numa análise.\n"
+"<b>filtered: (fp:)</b> - Portas filtradas descobertas numa análise.\n"
+"<b>unfiltered: (ufp:)</b> - Portas não filtradas encontradas numa análise "
+"(utilizando, por exemplo, uma análise ACK).\n"
 "<b>open|filtered: (ofp:)</b> - Portas no estado \"aberta|filtrada\".\n"
 "<b>closed|filtered: (cfp:)</b> - Portas no estado \"fechada|filtrada\".\n"
-"<b>service: (s:)</b> - Todos os campos relacionados ao serviço.\n"
+"<b>service: (s:)</b> - Todos os campos relacionados com o serviço.\n"
 "<b>inroute: (ir:)</b> - Corresponde a um router na saída de traceroute da análise.\n"
 
 #: zenmapGUI/ScanRunDetailsPage.py:76 zenmapGUI/ScanHostDetailsPage.py:73
@@ -891,7 +890,7 @@ msgstr "Nível de Verbosidade:"
 
 #: zenmapGUI/ScanRunDetailsPage.py:88
 msgid "Debug level:"
-msgstr "Nível de Debug:"
+msgstr "Nível de Depuração:"
 
 #: zenmapGUI/ScanRunDetailsPage.py:92
 msgid "Command Info"
@@ -966,7 +965,7 @@ msgid ""
 msgstr ""
 "Um erro inesperado causou uma falha em %(app_name)s. Por favor, copie o "
 "rastreamento de pilha abaixo e abra um relatório de erro em "
-"https://issues.nmap.org/ Os desenvolvedores verão seu relatório e tentarão "
+"https://issues.nmap.org/ Os programadores verão o seu relatório e tentarão "
 "corrigir o problema."
 
 #: zenmapGUI/CrashReport.py:114
@@ -1092,7 +1091,7 @@ msgstr "Em execução"
 
 #: zenmapGUI/ScanScanListPage.py:76
 msgid "Unsaved"
-msgstr "Não salvo"
+msgstr "Não guardado"
 
 #: zenmapGUI/ScanScanListPage.py:80
 msgid "Failed"
@@ -1132,8 +1131,8 @@ msgid ""
 "Topology is disabled because too many hosts can cause it\n"
 "to run slowly. The limit is %(limit)d hosts and there are %(num)d."
 msgstr ""
-"A topologia está desativada porque muitas máquinas podem fazer com que ela\n"
-"execute lentamente. O limite é %(limit)d máquinas e há %(num)d."
+"A topologia está desactivada porque demasiadas máquinas podem fazer com que ela\n"
+"execute lentamente. O limite é %(limit)d máquinas e existem %(num)d."
 
 #: zenmapGUI/FileChoosers.py:78
 #, python-format
@@ -1143,7 +1142,7 @@ msgstr "Todos os ficheiros (%s)"
 #: zenmapGUI/FileChoosers.py:88
 #, python-format
 msgid "Nmap XML files (%s)"
-msgstr "Arquivos XML do Nmap (%s)"
+msgstr "Ficheiros XML do Nmap (%s)"
 
 #: zenmapGUI/FileChoosers.py:98
 #, python-format
@@ -1164,7 +1163,7 @@ msgstr "Formato texto do Nmap (.nmap)"
 
 #: zenmapGUI/FileChoosers.py:190 radialnet/gui/SaveDialog.py:109
 msgid "Select File Type:"
-msgstr "Selecionar Tipo de Arquivo:"
+msgstr "Seleccionar Tipo de Ficheiro:"
 
 #: zenmapGUI/OptionBuilder.py:235
 msgid "Choose file"
@@ -1204,7 +1203,7 @@ msgstr "Perfil sem nome"
 
 #: zenmapGUI/ProfileEditor.py:307
 msgid "You must provide a name for this profile."
-msgstr "Você precisa atribuir um nome a este perfil"
+msgstr "Tem de atribuir um nome a este perfil"
 
 #: zenmapGUI/ProfileEditor.py:329
 msgid "Disallowed profile name"
@@ -1217,21 +1216,21 @@ msgid ""
 "underlying ConfigParser used to store profiles does not allow it.) Choose a "
 "different name."
 msgstr ""
-"Desculpe, o nome \"%s\" não é permitido devido a limitações técnicas. (O "
-"ConfigParser subjacente usado para armazenar perfis não permite.) Escolha "
+"Lamento, o nome \"%s\" não é permitido devido a limitações técnicas. (O "
+"ConfigParser subjacente utilizado para guardar perfis não o permite.) Escolha "
 "um nome diferente."
 
 #: zenmapGUI/ProfileEditor.py:355
 msgid "Deleting Profile"
-msgstr "Apagando Perfil"
+msgstr "A eliminar Perfil"
 
 #: zenmapGUI/ProfileEditor.py:357
 msgid ""
 "Your profile is going to be deleted! Click Ok to continue, or Cancel to go "
 "back to Profile Editor."
 msgstr ""
-"O seu perfil será excluído! Clique em Ok para continuar, ou em Cancelar para "
-"voltar ao Editor de Perfil."
+"O seu perfil vai ser eliminado! Clique em Ok para continuar, ou em Cancelar "
+"para voltar ao Editor de Perfil."
 
 #: zenmapGUI/SearchWindow.py:88
 msgid "Search Scans"
@@ -1255,7 +1254,7 @@ msgstr ""
 
 #: zenmapGUI/App.py:220
 msgid "Error creating the per-user configuration directory"
-msgstr "Erro ao criar o diretório de configuração por usuário"
+msgstr "Erro ao criar o directório de configuração por utilizador"
 
 #: zenmapGUI/App.py:221
 #, python-format
@@ -1269,14 +1268,14 @@ msgid ""
 "%(zenmap)s needs to create this directory to store information such as the "
 "list of scan profiles. Check for access to the directory and try again."
 msgstr ""
-"Ocorreu um erro ao criar o diretório %(dirname)s ou um dos ficheiros nele. "
-"O diretório é criado copiando o conteúdo de %(configdir)s. O erro específico "
+"Ocorreu um erro ao criar o directório %(dirname)s ou um dos ficheiros nele. "
+"O directório é criado copiando o conteúdo de %(configdir)s. O erro específico "
 "foi\n"
 "\n"
 "%(error)s\n"
 "\n"
-"%(zenmap)s precisa criar este diretório para armazenar informações como a "
-"lista de perfis de análise. Verifique o acesso ao diretório e tente novamente."
+"%(zenmap)s precisa de criar este directório para guardar informações como a "
+"lista de perfis de análise. Verifique o acesso ao directório e tente novamente."
 
 #: zenmapGUI/App.py:247
 msgid "Error parsing the configuration file"
@@ -1303,7 +1302,7 @@ msgstr ""
 
 #: zenmapGUI/App.py:263
 msgid "Restore default configuration?"
-msgstr "Restaurar configuração padrão?"
+msgstr "Restaurar configuração predefinida?"
 
 #: zenmapGUI/App.py:264
 #, python-format
@@ -1314,9 +1313,9 @@ msgid ""
 "Do this now? "
 msgstr ""
 "Para evitar mais erros ao analisar o ficheiro de configuração %(filename)s, "
-"você pode copiar a configuração padrão de %(dirname)s.\n"
+"pode copiar a configuração predefinida de %(dirname)s.\n"
 "\n"
-"Fazer isso agora? "
+"Fazer isto agora? "
 
 #: zenmapGUI/App.py:323
 #, python-format
@@ -1325,17 +1324,17 @@ msgid ""
 "\n"
 "Some %(nmap)s options need root privileges to work."
 msgstr ""
-"Você está tentando executar %(zenmap)s com um usuário não-root!\n"
+"Está a tentar executar %(zenmap)s com um utilizador não-root!\n"
 "\n"
-"Algumas opções do %(nmap)s precisam de privilégios de root para funcionar."
+"Algumas opções do %(nmap)s necessitam de privilégios de root para funcionar."
 
 #: zenmapGUI/App.py:328
 msgid "Non-root user"
-msgstr "Usuário não-root"
+msgstr "Utilizador não-root"
 
 #: zenmapGUI/ScanHostDetailsPage.py:126
 msgid "Host Status"
-msgstr "Status da Máquina"
+msgstr "Estado da Máquina"
 
 #: zenmapGUI/ScanHostDetailsPage.py:127
 msgid "Addresses"
@@ -1351,7 +1350,7 @@ msgstr "Sistema Operativo"
 
 #: zenmapGUI/ScanHostDetailsPage.py:131
 msgid "Ports used"
-msgstr "Portas usadas"
+msgstr "Portas utilizadas"
 
 #: zenmapGUI/ScanHostDetailsPage.py:132
 msgid "OS Classes"
@@ -1387,7 +1386,7 @@ msgstr "Tempo ligado:"
 
 #: zenmapGUI/ScanHostDetailsPage.py:160 radialnet/gui/NodeNotebook.py:421
 msgid "Last boot:"
-msgstr "Última inicialização:"
+msgstr "Último arranque:"
 
 #: zenmapGUI/ScanHostDetailsPage.py:173
 msgid "Vendor:"
@@ -1464,7 +1463,7 @@ msgstr "Visualizador de Máquinas"
 
 #: radialnet/gui/Toolbar.py:169
 msgid "Controls"
-msgstr "Controles"
+msgstr "Controlos"
 
 #: radialnet/gui/Toolbar.py:173
 msgid "Fisheye"
@@ -1600,7 +1599,7 @@ msgstr "Classe"
 
 #: radialnet/gui/NodeNotebook.py:535
 msgid "Used ports:"
-msgstr "Portas usadas:"
+msgstr "Portas utilizadas:"
 
 #: radialnet/gui/NodeNotebook.py:558
 msgid "Fingerprint"
@@ -1640,11 +1639,11 @@ msgstr "máquina com mais de 6 portas abertas"
 
 #: radialnet/gui/LegendWindow.py:189
 msgid "host is a router, switch, or WAP"
-msgstr "máquina é um router, switch ou WAP"
+msgstr "máquina é um router, comutador ou WAP"
 
 #: radialnet/gui/LegendWindow.py:193
 msgid "Traceroute connections"
-msgstr "Conexões de traceroute"
+msgstr "Ligações de traceroute"
 
 #: radialnet/gui/LegendWindow.py:197
 msgid "Thicker line means higher round-trip time"
@@ -1652,7 +1651,7 @@ msgstr "Linha mais grossa significa maior tempo de ida e volta"
 
 #: radialnet/gui/LegendWindow.py:201
 msgid "primary traceroute connection"
-msgstr "conexão de traceroute primária"
+msgstr "ligação de traceroute primária"
 
 #: radialnet/gui/LegendWindow.py:205
 msgid "alternate path"
@@ -1664,7 +1663,7 @@ msgstr "sem informação de traceroute"
 
 #: radialnet/gui/LegendWindow.py:217
 msgid "missing traceroute hop"
-msgstr "salto de traceroute ausente"
+msgstr "salto de traceroute em falta"
 
 #: radialnet/gui/LegendWindow.py:221
 msgid "Additional host icons"
@@ -1676,11 +1675,11 @@ msgstr "router"
 
 #: radialnet/gui/LegendWindow.py:229
 msgid "switch"
-msgstr "switch"
+msgstr "comutador"
 
 #: radialnet/gui/LegendWindow.py:234
 msgid "wireless access point"
-msgstr "ponto de acesso sem fio"
+msgstr "ponto de acesso sem fios"
 
 #: radialnet/gui/LegendWindow.py:238
 msgid "firewall"
@@ -1707,7 +1706,7 @@ msgid ""
 msgstr ""
 "O nome de ficheiro \"%s\" não tem uma extensão, e nenhum tipo de ficheiro "
 "específico foi escolhido.\n"
-"Insira uma extensão conhecida ou selecione o tipo de ficheiro da lista."
+"Introduza uma extensão conhecida ou seleccione o tipo de ficheiro da lista."
 
 #: radialnet/gui/SaveDialog.py:151
 msgid "Unknown filename extension"
@@ -1720,11 +1719,11 @@ msgid ""
 "Enter a known extension or select the file type from the list."
 msgstr ""
 "Não há tipo de ficheiro conhecido para a extensão de nome de ficheiro \"%s\".\n"
-"Insira uma extensão conhecida ou selecione o tipo de ficheiro da lista."
+"Introduza uma extensão conhecida ou seleccione o tipo de ficheiro da lista."
 
 #: radialnet/gui/ControlWidget.py:118
 msgid "Action"
-msgstr "Ação"
+msgstr "Acção"
 
 #: radialnet/gui/ControlWidget.py:161
 msgid "Red"
@@ -1744,11 +1743,11 @@ msgstr "<b>Olho de peixe</b> no anel"
 
 #: radialnet/gui/ControlWidget.py:482
 msgid "with interest factor"
-msgstr "com fator de interesse"
+msgstr "com factor de interesse"
 
 #: radialnet/gui/ControlWidget.py:487
 msgid "and spread factor"
-msgstr "e fator de dispersão"
+msgstr "e factor de dispersão"
 
 #: radialnet/gui/ControlWidget.py:592
 msgid "Interpolation"
@@ -1788,7 +1787,7 @@ msgstr "Espaço do anel inferior"
 
 #: radialnet/gui/ControlWidget.py:893
 msgid "View"
-msgstr "Visão"
+msgstr "Vista"
 
 #: radialnet/gui/ControlWidget.py:905
 msgid "Zoom"
@@ -1800,7 +1799,7 @@ msgstr "Navegação"
 
 #: radialnet/gui/HostsViewer.py:92
 msgid "No node selected"
-msgstr "Nenhum nó selecionado"
+msgstr "Nenhum nó seleccionado"
 
 #: radialnet/bestwidgets/windows.py:82
 msgid "Alert"
@@ -1854,7 +1853,7 @@ msgid ""
 "\"unfiltered\". Use ACK scan to map out firewall rulesets."
 msgstr ""
 "Envia sondas com o flag ACK definido. As portas serão marcadas como \"filtrada\" "
-"ou \"não filtrada\". Use a análise ACK para mapear conjuntos de regras de firewall."
+"ou \"não filtrada\". Utilize a análise ACK para mapear conjuntos de regras de firewall."
 
 #: zenmapCore/data/misc/profile_editor.xml:20
 msgid "ACK scan"
@@ -1878,7 +1877,7 @@ msgid ""
 "this can differentiate between \"closed\" and \"open|filtered\" ports."
 msgstr ""
 "Envia sondas com os bits FIN e ACK definidos. Em alguns sistemas derivados "
-"de BSD, isso pode diferenciar portas \"fechadas\" e \"aberta|filtrada\"."
+"de BSD, isto pode diferenciar portas \"fechadas\" e \"aberta|filtrada\"."
 
 #: zenmapCore/data/misc/profile_editor.xml:22
 msgid "Maimon scan"
@@ -1904,7 +1903,7 @@ msgid ""
 msgstr ""
 "Envia sondas com o flag SYN definido. Esta é a análise mais popular e "
 "geralmente a mais útil. É conhecida como análise \"furtiva\" porque evita "
-"estabelecer uma conexão TCP completa."
+"estabelecer uma ligação TCP completa."
 
 #: zenmapCore/data/misc/profile_editor.xml:24
 msgid "TCP SYN scan"
@@ -1916,9 +1915,10 @@ msgid ""
 "because it makes a full TCP connection. It is the default when a user does "
 "not have raw packet privileges or is scanning IPv6 networks."
 msgstr ""
-"Realiza análise usando a chamada de sistema connect. É semelhante à análise "
-"SYN, mas menos furtiva porque estabelece uma conexão TCP completa. É o padrão "
-"quando um usuário não tem privilégios de pacote bruto ou está analisando redes IPv6."
+"Realiza análise utilizando a chamada de sistema connect. É semelhante à "
+"análise SYN, mas menos furtiva porque estabelece uma ligação TCP completa. "
+"É a predefinição quando um utilizador não tem privilégios de pacote bruto "
+"ou está a analisar redes IPv6."
 
 #: zenmapCore/data/misc/profile_editor.xml:25
 msgid "TCP connect scan"
@@ -1930,7 +1930,7 @@ msgid ""
 "systems to differentiate open ports from closed ones, rather than always "
 "printing \"unfiltered\" when a RST is returned. "
 msgstr ""
-"Igual à análise ACK, exceto que explora um detalhe de implementação de "
+"Igual à análise ACK, excepto que explora um detalhe de implementação de "
 "certos sistemas para diferenciar portas abertas das fechadas, em vez de "
 "sempre imprimir \"não filtrada\" quando um RST é retornado. "
 
@@ -1961,7 +1961,7 @@ msgid ""
 "Scan UDP ports. UDP is in general slower and more difficult to scan than "
 "TCP, and is often ignored by security auditors."
 msgstr ""
-"Analisa portas UDP. O UDP é geralmente mais lento e mais difícil de varrer "
+"Analisa portas UDP. O UDP é geralmente mais lento e mais difícil de analisar "
 "do que o TCP, e muitas vezes é ignorado pelos auditores de segurança."
 
 #: zenmapCore/data/misc/profile_editor.xml:31
@@ -2009,8 +2009,8 @@ msgid ""
 "SCTP is a layer 4 protocol used mostly for telephony related applications.  "
 "This is the SCTP equivalent of a TCP SYN stealth scan."
 msgstr ""
-"SCTP é um protocolo de camada 4 usado principalmente para aplicações "
-"relacionadas à telefonia. Este é o equivalente SCTP de uma análise furtiva "
+"SCTP é um protocolo de camada 4 utilizado principalmente para aplicações "
+"relacionadas com a telefonia. Este é o equivalente SCTP de uma análise furtiva "
 "TCP SYN."
 
 #: zenmapCore/data/misc/profile_editor.xml:35
@@ -2021,8 +2021,8 @@ msgstr "Análise de porta SCTP INIT"
 msgid ""
 "SCTP is a layer 4 protocol used mostly for telephony related applications."
 msgstr ""
-"SCTP é um protocolo de camada 4 usado principalmente para aplicações "
-"relacionadas à telefonia."
+"SCTP é um protocolo de camada 4 utilizado principalmente para aplicações "
+"relacionadas com a telefonia."
 
 #: zenmapCore/data/misc/profile_editor.xml:36
 msgid "SCTP cookie-echo port scan"
@@ -2050,7 +2050,7 @@ msgid ""
 "Set the timing template to slow down the scan to use less bandwidth and "
 "target machine resources."
 msgstr ""
-"Define o modelo de temporização para desacelerar a análise a fim de usar "
+"Define o modelo de temporização para desacelerar a análise a fim de utilizar "
 "menos largura de banda e recursos da máquina alvo."
 
 #: zenmapCore/data/misc/profile_editor.xml:43
@@ -2059,7 +2059,7 @@ msgstr "Educado"
 
 #: zenmapCore/data/misc/profile_editor.xml:44
 msgid "Set the timing template to not modify the default Nmap value."
-msgstr "Define o modelo de temporização para não modificar o valor padrão do Nmap."
+msgstr "Define o modelo de temporização para não modificar o valor predefinido do Nmap."
 
 #: zenmapCore/data/misc/profile_editor.xml:44
 msgid "Normal"
@@ -2070,8 +2070,8 @@ msgid ""
 "Set the timing template for faster scan. Used when on a reasonably fast and "
 "reliable network."
 msgstr ""
-"Define o modelo de temporização para análise mais rápida. Usado quando em "
-"uma rede razoavelmente rápida e confiável."
+"Define o modelo de temporização para análise mais rápida. Utilizado quando "
+"numa rede razoavelmente rápida e fiável."
 
 #: zenmapCore/data/misc/profile_editor.xml:45
 msgid "Aggressive"
@@ -2082,8 +2082,8 @@ msgid ""
 "Set the timing template for the fastest scan. Used when on a fast network or "
 "when willing to sacrifice accuracy for speed."
 msgstr ""
-"Define o modelo de temporização para a análise mais rápida. Usado quando "
-"em uma rede rápida ou quando se está disposto a sacrificar precisão por velocidade."
+"Define o modelo de temporização para a análise mais rápida. Utilizado quando "
+"numa rede rápida ou quando se está disposto a sacrificar precisão por velocidade."
 
 #: zenmapCore/data/misc/profile_editor.xml:46
 msgid "Insane"
@@ -2094,12 +2094,12 @@ msgid ""
 "Enable OS detection (-O), version detection (-sV), script scanning (-sC), "
 "and traceroute (--traceroute)."
 msgstr ""
-"Habilita detecção de SO (-O), detecção de versão (-sV), análise de scripts "
+"Activa a detecção de SO (-O), detecção de versão (-sV), análise de scripts "
 "(-sC) e traceroute (--traceroute)."
 
 #: zenmapCore/data/misc/profile_editor.xml:48
 msgid "Enable all advanced/aggressive options"
-msgstr "Habilitar todas as opções avançadas/agressivas"
+msgstr "Activar todas as opções avançadas/agressivas"
 
 #: zenmapCore/data/misc/profile_editor.xml:49
 msgid "Attempt to discover the operating system running on remote systems."
@@ -2126,8 +2126,8 @@ msgid ""
 "which Nmap will check before scanning."
 msgstr ""
 "Realiza análise falsificando pacotes de um computador zumbi para que os "
-"alvos não recebam pacotes do seu endereço IP. O zumbi deve atender a certas "
-"condições que o Nmap verificará antes de varrer."
+"alvos não recebam pacotes do seu endereço IP. O zumbi deve satisfazer certas "
+"condições que o Nmap verificará antes de analisar."
 
 #: zenmapCore/data/misc/profile_editor.xml:51
 msgid "Idle Scan (Zombie)"
@@ -2138,7 +2138,7 @@ msgid ""
 "Use an FTP server to port scan other hosts by sending a file to each "
 "interesting port of a target host."
 msgstr ""
-"Usa um servidor FTP para fazer análise de portas em outras máquinas enviando "
+"Utiliza um servidor FTP para fazer análise de portas noutras máquinas enviando "
 "um ficheiro para cada porta interessante de uma máquina alvo."
 
 #: zenmapCore/data/misc/profile_editor.xml:52
@@ -2147,15 +2147,15 @@ msgstr "Ataque FTP bounce"
 
 #: zenmapCore/data/misc/profile_editor.xml:53
 msgid "Never do reverse DNS. This can slash scanning times."
-msgstr "Nunca faz DNS reverso. Isso pode reduzir drasticamente os tempos de análise."
+msgstr "Nunca faz DNS reverso. Isto pode reduzir drasticamente os tempos de análise."
 
 #: zenmapCore/data/misc/profile_editor.xml:53
 msgid "Disable reverse DNS resolution"
-msgstr "Desabilitar resolução DNS reversa"
+msgstr "Desactivar resolução DNS inversa"
 
 #: zenmapCore/data/misc/profile_editor.xml:54
 msgid "Enable IPv6 scanning."
-msgstr "Habilita análise IPv6."
+msgstr "Activa análise IPv6."
 
 #: zenmapCore/data/misc/profile_editor.xml:54
 msgid "IPv6 support"
@@ -2169,16 +2169,16 @@ msgstr "Opções de ping"
 msgid ""
 "Don't check if targets are up before scanning them. Scan every target listed."
 msgstr ""
-"Não verifica se os alvos estão ativos antes de analisá-los. Analisa cada "
+"Não verifica se os alvos estão activos antes de os analisar. Analisa cada "
 "alvo listado."
 
 #: zenmapCore/data/misc/profile_editor.xml:57
 msgid "Don't ping before scanning"
-msgstr "Não enviar ping antes de varrer"
+msgstr "Não enviar ping antes de analisar"
 
 #: zenmapCore/data/misc/profile_editor.xml:58
 msgid "Send an ICMP echo request (ping) probe to see if targets are up."
-msgstr "Envia uma sonda de requisição de eco ICMP (ping) para ver se os alvos estão ativos."
+msgstr "Envia uma sonda de pedido de eco ICMP (ping) para ver se os alvos estão activos."
 
 #: zenmapCore/data/misc/profile_editor.xml:58
 msgid "ICMP ping"
@@ -2186,27 +2186,27 @@ msgstr "Ping ICMP"
 
 #: zenmapCore/data/misc/profile_editor.xml:59
 msgid "Send an ICMP timestamp probe to see if targets are up."
-msgstr "Envia uma sonda de timestamp ICMP para ver se os alvos estão ativos."
+msgstr "Envia uma sonda de timestamp ICMP para ver se os alvos estão activos."
 
 #: zenmapCore/data/misc/profile_editor.xml:59
 msgid "ICMP timestamp request"
-msgstr "Requisição de timestamp ICMP"
+msgstr "Pedido de timestamp ICMP"
 
 #: zenmapCore/data/misc/profile_editor.xml:60
 msgid "Send an ICMP address mask request probe to see if targets are up."
-msgstr "Envia uma sonda de requisição de máscara de endereço ICMP para ver se os alvos estão ativos."
+msgstr "Envia uma sonda de pedido de máscara de endereço ICMP para ver se os alvos estão activos."
 
 #: zenmapCore/data/misc/profile_editor.xml:60
 msgid "ICMP netmask request"
-msgstr "Requisição de máscara de rede ICMP"
+msgstr "Pedido de máscara de rede ICMP"
 
 #: zenmapCore/data/misc/profile_editor.xml:61
 msgid ""
 "Send one or more ACK probes to see if targets are up. Give a list of ports "
 "or leave the argument blank to use a default port."
 msgstr ""
-"Envia uma ou mais sondas ACK para ver se os alvos estão ativos. Forneça uma "
-"lista de portas ou deixe o argumento em branco para usar uma porta padrão."
+"Envia uma ou mais sondas ACK para ver se os alvos estão activos. Forneça uma "
+"lista de portas ou deixe o argumento em branco para utilizar uma porta predefinida."
 
 #: zenmapCore/data/misc/profile_editor.xml:61
 msgid "ACK ping"
@@ -2217,8 +2217,8 @@ msgid ""
 "Send one or more SYN probes to see if targets are up. Give a list of ports "
 "or leave the argument blank to use a default port."
 msgstr ""
-"Envia uma ou mais sondas SYN para ver se os alvos estão ativos. Forneça uma "
-"lista de portas ou deixe o argumento em branco para usar uma porta padrão."
+"Envia uma ou mais sondas SYN para ver se os alvos estão activos. Forneça uma "
+"lista de portas ou deixe o argumento em branco para utilizar uma porta predefinida."
 
 #: zenmapCore/data/misc/profile_editor.xml:62
 msgid "SYN ping"
@@ -2229,8 +2229,8 @@ msgid ""
 "Send one or more UDP probes to see if targets are up. Give a list of ports "
 "or leave the argument blank to use a default port."
 msgstr ""
-"Envia uma ou mais sondas UDP para ver se os alvos estão ativos. Forneça uma "
-"lista de portas ou deixe o argumento em branco para usar uma porta padrão."
+"Envia uma ou mais sondas UDP para ver se os alvos estão activos. Forneça uma "
+"lista de portas ou deixe o argumento em branco para utilizar uma porta predefinida."
 
 #: zenmapCore/data/misc/profile_editor.xml:63
 msgid "UDP probes"
@@ -2242,8 +2242,8 @@ msgid ""
 "list of protocols or leave the argument blank to use a default list"
 msgstr ""
 "Envia uma ou mais sondas de protocolo IP bruto para ver se os alvos estão "
-"ativos. Forneça uma lista de protocolos ou deixe o argumento em branco para "
-"usar uma lista padrão"
+"activos. Forneça uma lista de protocolos ou deixe o argumento em branco para "
+"utilizar uma lista predefinida"
 
 #: zenmapCore/data/misc/profile_editor.xml:64
 msgid "IPProto probes"
@@ -2254,9 +2254,9 @@ msgid ""
 "Send SCTP INIT chunk packets to see if targets are up.  Give a list of ports "
 "or leave the argument blank to use a default port."
 msgstr ""
-"Envia pacotes de fragmento SCTP INIT para ver se os alvos estão ativos. "
-"Forneça uma lista de portas ou deixe o argumento em branco para usar uma "
-"porta padrão."
+"Envia pacotes de fragmento SCTP INIT para ver se os alvos estão activos. "
+"Forneça uma lista de portas ou deixe o argumento em branco para utilizar uma "
+"porta predefinida."
 
 #: zenmapCore/data/misc/profile_editor.xml:65
 msgid "SCTP INIT ping probes"
@@ -2271,8 +2271,8 @@ msgid ""
 "Use the Nmap Scripting Engine to gain more information about targets after "
 "scanning them."
 msgstr ""
-"Usa o Nmap Scripting Engine para obter mais informações sobre os alvos após "
-"analisá-los."
+"Utiliza o Nmap Scripting Engine para obter mais informações sobre os alvos "
+"após analisá-los."
 
 #: zenmapCore/data/misc/profile_editor.xml:68
 msgid "Script scan"
@@ -2285,7 +2285,7 @@ msgid ""
 "\"vuln\", \"auth\", \"external\", \"default\", and \"all\". If blank, "
 "scripts in the \"default\" category are run."
 msgstr ""
-"Executa os scripts fornecidos. Forneça nomes de scripts, nomes de diretórios "
+"Executa os scripts fornecidos. Forneça nomes de scripts, nomes de directórios "
 "ou nomes de categorias. As categorias são \"safe\", \"intrusive\", \"malware\", "
 "\"discovery\", \"vuln\", \"auth\", \"external\", \"default\" e \"all\". Se "
 "estiver em branco, os scripts na categoria \"default\" são executados."
@@ -2309,7 +2309,7 @@ msgstr "Argumentos de script"
 
 #: zenmapCore/data/misc/profile_editor.xml:71
 msgid "Show all information sent and received by the scripting engine."
-msgstr "Mostra todas as informações enviadas e recebidas pelo motor de scripts."
+msgstr "Mostra toda a informação enviada e recebida pelo motor de scripts."
 
 #: zenmapCore/data/misc/profile_editor.xml:71
 msgid "Trace script execution"
@@ -2332,12 +2332,12 @@ msgid ""
 "Specifies a newline-, space-, or tab-delimited file of targets to exclude "
 "from the scan."
 msgstr ""
-"Especifica um ficheiro de alvos delimitado por nova linha, espaço ou tabulação "
-"para excluir da análise."
+"Especifica um ficheiro de alvos delimitado por nova linha, espaço ou "
+"tabulação para excluir da análise."
 
 #: zenmapCore/data/misc/profile_editor.xml:75
 msgid "Exclusion file"
-msgstr "Arquivo de exclusão"
+msgstr "Ficheiro de exclusão"
 
 #: zenmapCore/data/misc/profile_editor.xml:76
 msgid "Reads target list specification from an input file."
@@ -2345,7 +2345,7 @@ msgstr "Lê a especificação da lista de alvos de um ficheiro de entrada."
 
 #: zenmapCore/data/misc/profile_editor.xml:76
 msgid "Target list file"
-msgstr "Arquivo de lista de alvos"
+msgstr "Ficheiro de lista de alvos"
 
 #: zenmapCore/data/misc/profile_editor.xml:77
 msgid ""
@@ -2353,21 +2353,21 @@ msgid ""
 "is used for a never-ending scan."
 msgstr ""
 "Opção para escolher alvos aleatoriamente. Informa ao Nmap quantos IPs gerar. "
-"0 é usado para uma análise sem fim."
+"0 é utilizado para uma análise sem fim."
 
 #: zenmapCore/data/misc/profile_editor.xml:77
 msgid "Scan random hosts"
-msgstr "Varrer máquinas aleatórias"
+msgstr "Analisar máquinas aleatórias"
 
 #: zenmapCore/data/misc/profile_editor.xml:78
 msgid ""
 "This option specifies which ports you want to scan and overrides the default."
 msgstr ""
-"Esta opção especifica quais portas você deseja varrer e substitui o padrão."
+"Esta opção especifica quais portas deseja analisar e substitui a predefinição."
 
 #: zenmapCore/data/misc/profile_editor.xml:78
 msgid "Ports to scan"
-msgstr "Portas a varrer"
+msgstr "Portas a analisar"
 
 #: zenmapCore/data/misc/profile_editor.xml:79
 msgid ""
@@ -2391,19 +2391,19 @@ msgid ""
 "a list of addresses separated by commas. Use RND for a random address and ME "
 "to set the position of your address."
 msgstr ""
-"Envia sondas de engodo falsas de endereços falsificados para ocultar seu "
+"Envia sondas de engodo falsas de endereços falsificados para ocultar o seu "
 "próprio endereço. Forneça uma lista de endereços separados por vírgulas. "
-"Use RND para um endereço aleatório e ME para definir a posição do seu endereço."
+"Utilize RND para um endereço aleatório e ME para definir a posição do seu endereço."
 
 #: zenmapCore/data/misc/profile_editor.xml:82
 msgid "Use decoys to hide identity"
-msgstr "Usar engodos para ocultar identidade"
+msgstr "Utilizar engodos para ocultar identidade"
 
 #: zenmapCore/data/misc/profile_editor.xml:83
 msgid ""
 "Specify the IP address of the interface you wish to send packets through."
 msgstr ""
-"Especifica o endereço IP da interface pela qual você deseja enviar pacotes."
+"Especifica o endereço IP da interface através da qual deseja enviar pacotes."
 
 #: zenmapCore/data/misc/profile_editor.xml:83
 msgid "Set source IP address"
@@ -2439,7 +2439,7 @@ msgstr "Quaisquer opções extras para adicionar à linha de comando."
 
 #: zenmapCore/data/misc/profile_editor.xml:88
 msgid "Extra options defined by user"
-msgstr "Opções extras definidas pelo usuário"
+msgstr "Opções extras definidas pelo utilizador"
 
 #: zenmapCore/data/misc/profile_editor.xml:89
 msgid "Set the IPv4 time-to-live field in sent packets to the given value."
@@ -2466,8 +2466,8 @@ msgid ""
 "Print more information about the scan in progress. Open ports are shown as "
 "they are found as well as completion time estimates."
 msgstr ""
-"Imprime mais informações sobre a análise em andamento. As portas abertas "
-"são exibidas à medida que são encontradas, bem como estimativas de tempo de conclusão."
+"Imprime mais informações sobre a análise em curso. As portas abertas são "
+"exibidas à medida que são encontradas, bem como estimativas de tempo de conclusão."
 
 #: zenmapCore/data/misc/profile_editor.xml:91
 msgid "Verbosity level"
@@ -2495,19 +2495,19 @@ msgstr "Rastreamento de pacotes"
 
 #: zenmapCore/data/misc/profile_editor.xml:94
 msgid "Scan ports in order instead of randomizing them."
-msgstr "Analisa portas em ordem em vez de aleatorizá-las."
+msgstr "Analisa portas em ordem em vez de as aleatorizar."
 
 #: zenmapCore/data/misc/profile_editor.xml:94
 msgid "Disable randomizing scanned ports"
-msgstr "Desabilitar aleatorização de portas analisadas"
+msgstr "Desactivar aleatorização de portas analisadas"
 
 #: zenmapCore/data/misc/profile_editor.xml:95
 msgid ""
 "Trace the network path to each target after scanning. This works with all "
 "scan types except connect scan (-sT) and idle scan (-sI)."
 msgstr ""
-"Rastreia o caminho de rede para cada alvo após a análise. Isso funciona "
-"com todos os tipos de análise, exceto análise connect (-sT) e análise "
+"Rastreia o caminho de rede para cada alvo após a análise. Isto funciona "
+"com todos os tipos de análise, excepto análise connect (-sT) e análise "
 "idle (-sI)."
 
 #: zenmapCore/data/misc/profile_editor.xml:95
@@ -2536,13 +2536,13 @@ msgid ""
 "is in seconds by default, or may be followed by a suffix of 'ms' for "
 "milliseconds, 's' for seconds, 'm' for minutes, or 'h' for hours."
 msgstr ""
-"Desiste de uma máquina se ela não terminar de ser varrida neste tempo. "
-"O tempo é em segundos por padrão, ou pode ser seguido por um sufixo 'ms' "
+"Desiste de uma máquina se não terminar de ser analisada neste tempo. "
+"O tempo é em segundos por predefinição, ou pode ser seguido por um sufixo 'ms' "
 "para milissegundos, 's' para segundos, 'm' para minutos, ou 'h' para horas."
 
 #: zenmapCore/data/misc/profile_editor.xml:99
 msgid "Max time to scan a target"
-msgstr "Tempo máximo para varrer um alvo"
+msgstr "Tempo máximo para analisar um alvo"
 
 #: zenmapCore/data/misc/profile_editor.xml:100
 msgid ""
@@ -2552,9 +2552,9 @@ msgid ""
 "'h' for hours."
 msgstr ""
 "Aguarda no máximo este tempo por uma resposta de sonda antes de desistir ou "
-"retransmitir a sonda. O tempo é em segundos por padrão, ou pode ser seguido "
-"por um sufixo 'ms' para milissegundos, 's' para segundos, 'm' para minutos, "
-"ou 'h' para horas."
+"retransmitir a sonda. O tempo é em segundos por predefinição, ou pode ser "
+"seguido por um sufixo 'ms' para milissegundos, 's' para segundos, 'm' para "
+"minutos, ou 'h' para horas."
 
 #: zenmapCore/data/misc/profile_editor.xml:100
 msgid "Max probe timeout"
@@ -2568,9 +2568,9 @@ msgid ""
 "'h' for hours."
 msgstr ""
 "Aguarda pelo menos este tempo por uma resposta de sonda antes de desistir ou "
-"retransmitir a sonda. O tempo é em segundos por padrão, ou pode ser seguido "
-"por um sufixo 'ms' para milissegundos, 's' para segundos, 'm' para minutos, "
-"ou 'h' para horas."
+"retransmitir a sonda. O tempo é em segundos por predefinição, ou pode ser "
+"seguido por um sufixo 'ms' para milissegundos, 's' para segundos, 'm' para "
+"minutos, ou 'h' para horas."
 
 #: zenmapCore/data/misc/profile_editor.xml:101
 msgid "Min probe timeout"
@@ -2581,9 +2581,9 @@ msgid ""
 "Use the time given as the initial estimate of round-trip time. This can "
 "speed up scans if you know a good time for the network you're scanning."
 msgstr ""
-"Usa o tempo fornecido como estimativa inicial do tempo de ida e volta. Isso "
-"pode acelerar as análises se você conhecer um bom tempo para a rede que "
-"está analisando."
+"Utiliza o tempo fornecido como estimativa inicial do tempo de ida e volta. "
+"Isto pode acelerar as análises se conhecer um bom tempo para a rede que "
+"está a analisar."
 
 #: zenmapCore/data/misc/profile_editor.xml:102
 msgid "Initial probe timeout"
@@ -2641,9 +2641,9 @@ msgid ""
 "minutes, or 'h' for hours."
 msgstr ""
 "Não permite que o atraso de análise (atraso de tempo entre sondas sucessivas) "
-"cresça além do tempo fornecido. O tempo é em segundos por padrão, ou pode ser "
-"seguido por um sufixo 'ms' para milissegundos, 's' para segundos, 'm' para "
-"minutos, ou 'h' para horas."
+"cresça além do tempo fornecido. O tempo é em segundos por predefinição, ou "
+"pode ser seguido por um sufixo 'ms' para milissegundos, 's' para segundos, "
+"'m' para minutos, ou 'h' para horas."
 
 #: zenmapCore/data/misc/profile_editor.xml:107
 msgid "Max scan delay"
@@ -2656,8 +2656,9 @@ msgid ""
 "for milliseconds, 's' for seconds, 'm' for minutes, or 'h' for hours."
 msgstr ""
 "Aguarda pelo menos o tempo fornecido entre cada sonda enviada a uma determinada "
-"máquina. O tempo é em segundos por padrão, ou pode ser seguido por um sufixo "
-"'ms' para milissegundos, 's' para segundos, 'm' para minutos, ou 'h' para horas."
+"máquina. O tempo é em segundos por predefinição, ou pode ser seguido por um "
+"sufixo 'ms' para milissegundos, 's' para segundos, 'm' para minutos, ou 'h' "
+"para horas."
 
 #: zenmapCore/data/misc/profile_editor.xml:108
 msgid "Min delay between probes"
